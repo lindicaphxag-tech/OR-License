@@ -1,0 +1,14 @@
+{
+  "stock": [
+    {"stock_id": "S6", "length_mm": 6000, "cost": 41.5, "available": 3},
+    {"stock_id": "S4", "length_mm": 4000, "cost": 28.5, "available": 6},
+    {"stock_id": "S2", "length_mm": 2000, "cost": 15.5, "available": 12}
+  ],
+  "kerf_mm": 3,
+  "pieces": [
+    {"piece_id": "A", "length_mm": 1980, "demand": 5},
+    {"piece_id": "B", "length_mm": 1310, "demand": 8},
+    {"piece_id": "C", "length_mm": 740, "demand": 10},
+    {"piece_id": "D", "length_mm": 450, "demand": 14}
+  ]
+}

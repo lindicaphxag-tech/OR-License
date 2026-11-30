@@ -1,0 +1,44 @@
+{
+  "schema_version": 2,
+  "benchmark_version": "30_cutting_stock_kerf-1",
+  "groups": {
+    "all": [
+      "01",
+      "02",
+      "03"
+    ],
+    "narrow_kerf": [
+      "01",
+      "03"
+    ],
+    "wide_kerf": [
+      "02"
+    ]
+  },
+  "group_predicates": {
+    "all": {
+      "op": "all"
+    },
+    "narrow_kerf": {
+      "field": "kerf_mm",
+      "op": "lt",
+      "value": 4
+    },
+    "wide_kerf": {
+      "field": "kerf_mm",
+      "op": "ge",
+      "value": 4
+    }
+  },
+  "group_basis": {
+    "all": "Every official instance.",
+    "narrow_kerf": "Executable predicate kerf_mm < 4.",
+    "wide_kerf": "Executable predicate kerf_mm >= 4."
+  },
+  "analysis_partition": [
+    "narrow_kerf",
+    "wide_kerf"
+  ],
+  "overlap_policy": "analysis_partition_is_mutually_exclusive_and_exhaustive",
+  "model_visibility": "hidden_evaluation_metadata"
+}
